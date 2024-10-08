@@ -2,7 +2,7 @@
 ![](https://img.wattpad.com/story_parts/1482512379/images/17fc5c2a1b8db1d0817457553841.jpg)
 
 
-# ### Explora las Maravillas Naturales de la República Dominicana con [Jeloumatours](https://www.jeloumatours.com/trip-types/)
+**Explora las Maravillas Naturales de la República Dominicana con [Jeloumatours](https://www.jeloumatours.com/trip-types/)**
 
 La República Dominicana alberga algunas de las maravillas naturales más espectaculares del Caribe, y [Jeloumatours](https://www.jeloumatours.com/trip-types/) es tu puerta de entrada para explorar estos paisajes impresionantes. Nuestros eco-tours están diseñados para mostrar la belleza natural de la isla mientras promovemos prácticas de turismo sostenible.
 
